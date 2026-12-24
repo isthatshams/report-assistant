@@ -4,6 +4,10 @@ Ask a question about a company's annual report and get an answer with the page n
 
 Annual reports are long, and a wrong number matters. I built this to learn RAG and to get answers I can check, because each one shows its page number.
 
+## Example
+
+![One question answered with its page number, and one correctly refused](docs/screenshot.png)
+
 ## How it works
 
 1. `ingest.py` reads the PDF, splits each page into 200-word chunks (40-word overlap), and stores their embeddings in Qdrant.
