@@ -19,12 +19,14 @@ Score: 6/10
 - Expected: North America, the Middle East and North Africa (MENA), and Europe and the Rest of the World. (page 3)
 - Got: Hikma operates primarily in the MENA region, North America and Europe (page 77). It also reports the United Kingdom separately as a geographical market (page 89).
 - Result: fail
+- fail (answer incomplete: left out "Rest of the World")
 
 ## 4. What percentage of Hikma's Group core revenue in 2025 came from each of its three geographical regions?
 
 - Expected: {'North America': '59.0%', 'MENA': '32.5%', 'Europe and Rest of World': '8.5%'} (page 11)
 - Got: I can't find this in the report.
 - Result: fail
+- fail (search: right passage ranked 206, limit is 15)
 
 ## 5. Where are Hikma's R&D hubs located?
 
@@ -37,12 +39,14 @@ Score: 6/10
 - Expected: More than 4,700 MWh. (page 24)
 - Got: I can't find this in the report.
 - Result: fail
+- fail (search: right passage ranked 22, limit is 15)
 
 ## 7. How many new products did Hikma launch in the MENA region during 2025?
 
 - Expected: 40 new products. (page 12)
 - Got: I can't find this in the report.
 - Result: fail
+- fail (search: right passage ranked 25, limit is 15)
 
 ## 8. Name four organisations Hikma partnered with in 2025 to expand access to healthcare in MENA, and briefly explain the purpose of each partnership.
 
