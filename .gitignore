@@ -1,0 +1,5 @@
+.env
+.venv/
+data/
+qdrant_data/
+plan.md
