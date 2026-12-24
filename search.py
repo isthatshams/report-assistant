@@ -5,7 +5,7 @@ from ingest import COLLECTION, DB_PATH, MODEL_NAME
 
 model = SentenceTransformer(MODEL_NAME)
 
-def search(question, limit=5):
+def search(question, limit=15):
   vector = model.encode(question).tolist()
   client = QdrantClient(path = DB_PATH)
   hits = client.query_points(COLLECTION, query=vector, limit=limit).points
